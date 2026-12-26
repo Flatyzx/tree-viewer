@@ -8,4 +8,4 @@ if __name__ == "__main__":
     elif len(argv) > 2: use_path = argv[2]
 
     view = Viewer(use_path)
-    view.getDirectorys()
+    view.getDirectorys(view.path)
